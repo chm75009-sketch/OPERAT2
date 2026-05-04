@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Decretio · Tableau de bord</title>
+<style>
+  :root {
+    --ink: #0c1821;
+    --ink-soft: #2a3744;
+    --paper: #f6f3eb;
+    --paper-soft: #faf7ee;
+    --terracotta: #c8543a;
+    --terracotta-soft: #e87d68;
+    --gray-line: #d8d3c4;
+    --gray-soft: #ebe7da;
+    --green: #4a7c59;
+    --orange: #c98148;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'IBM Plex Sans', -apple-system, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.5;
+    font-size: 14px;
+  }
+
+  /* ===== HEADER ===== */
+  .topbar {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 14px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 3px solid var(--terracotta);
+  }
+
+  .topbar-brand {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+  }
+  .topbar-brand::after { content: "."; color: var(--terracotta); }
+
+  .topbar-meta {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 13px;
+  }
+
+  .topbar-user {
+    color: var(--gray-line);
+  }
+
+  .topbar-logout {
+    background: transparent;
+    border: 1px solid var(--gray-line);
+    color: var(--paper);
+    padding: 6px 14px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+    transition: all 0.15s;
+  }
+  .topbar-logout:hover { background: var(--terracotta); border-color: var(--terracotta); }
+
+  /* ===== LAYOUT ===== */
+  .layout {
+    display: flex;
+    min-height: calc(100vh - 60px);
+  }
+
+  .sidebar {
+    width: 280px;
+    background: white;
+    border-right: 1px solid var(--gray-line);
+    padding: 24px 20px;
+    flex-shrink: 0;
+  }
+
+  .main-content {
+    flex: 1;
+    padding: 32px 40px;
+    overflow-y: auto;
+  }
+
+  /* ===== SIDEBAR ===== */
+  .sidebar-section {
+    margin-bottom: 32px;
+  }
+
+  .sidebar-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--ink-soft);
+    margin-bottom: 12px;
+    padding: 0 4px;
+  }
+
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    color: var(--ink);
+    transition: background 0.15s;
+    margin-bottom: 4px;
+    font-size: 14px;
+  }
+  .nav-item:hover { background: var(--paper-soft); }
+  .nav-item.active {
+    background: var(--ink);
+    color: var(--paper);
+    font-weight: 500;
+  }
+
+  .nav-icon {
+    width: 18px;
+    height: 18px;
+    opacity: 0.7;
+  }
+  .nav-item.active .nav-icon { opacity: 1; }
+
+  .structure-card {
+    background: var(--paper-soft);
+    border: 1px solid var(--gray-line);
+    border-radius: 3px;
+    padding: 14px;
+    margin-bottom: 16px;
+  }
+  .structure-name {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 1.3;
+    margin-bottom: 4px;
+  }
+  .structure-meta {
+    font-size: 12px;
+    color: var(--ink-soft);
+    font-family: 'IBM Plex Mono', monospace;
+  }
+
+  /* ===== MAIN HEADER ===== */
+  .page-header {
+    margin-bottom: 32px;
+  }
+
+  .breadcrumb {
+    font-size: 12px;
+    color: var(--ink-soft);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+
+  .breadcrumb a {
+    color: var(--terracotta);
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .breadcrumb a:hover { text-decoration: underline; }
+
+  .page-title {
+    font-family: 'Fraunces', serif;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+
+  .page-subtitle {
+    font-size: 15px;
+    color: var(--ink-soft);
+    margin-top: 6px;
+  }
+
+  /* ===== KPIs ===== */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .kpi {
+    background: white;
+    border: 1px solid var(--gray-line);
+    border-radius: 3px;
+    padding: 20px;
+  }
+  .kpi-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--ink-soft);
+    margin-bottom: 8px;
+  }
+  .kpi-value {
+    font-family: 'Fraunces', serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1;
+    color: var(--ink);
+  }
+  .kpi-unit {
+    font-size: 14px;
+    color: var(--ink-soft);
+    font-weight: 400;
+    margin-left: 4px;
+  }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--ink-soft);
+    margin-top: 6px;
+  }
+
+  /* ===== TABLE ===== */
+  .toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    gap: 16px;
+  }
+
+  .toolbar-left {
+    flex: 1;
+  }
+
+  .search-input {
+    width: 100%;
+    max-width: 360px;
+    padding: 10px 14px;
+    border: 1px solid var(--gray-line);
+    border-radius: 3px;
+    font-size: 14px;
+    font-family: inherit;
+    background: white;
+  }
+  .search-input:focus { outline: none; border-color: var(--terracotta); }
+
+  .btn {
+    padding: 10px 16px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 500;
+    border: 1px solid var(--ink);
+    background: var(--ink);
+    color: var(--paper);
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .btn:hover { background: var(--ink-soft); }
+
+  .btn-secondary {
+    background: white;
+    color: var(--ink);
+    border-color: var(--gray-line);
+  }
+  .btn-secondary:hover {
+    border-color: var(--ink);
+    background: var(--paper-soft);
+  }
+
+  .btn-terracotta {
+    background: var(--terracotta);
+    border-color: var(--terracotta);
+  }
+  .btn-terracotta:hover { background: var(--terracotta-soft); border-color: var(--terracotta-soft); }
+
+  .btn-sm { padding: 6px 12px; font-size: 12px; }
+
+  .table-container {
+    background: white;
+    border: 1px solid var(--gray-line);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  thead th {
+    text-align: left;
+    padding: 12px 16px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--ink-soft);
+    background: var(--paper-soft);
+    border-bottom: 1px solid var(--gray-line);
+    font-weight: 600;
+  }
+
+  tbody td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--gray-soft);
+    vertical-align: middle;
+  }
+
+  tbody tr { transition: background 0.1s; }
+  tbody tr:hover { background: var(--paper-soft); cursor: pointer; }
+  tbody tr:last-child td { border-bottom: none; }
+
+  .efa-numero {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--ink-soft);
+    background: var(--paper-soft);
+    padding: 2px 6px;
+    border-radius: 2px;
+  }
+
+  .efa-nom {
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .efa-meta {
+    font-size: 12px;
+    color: var(--ink-soft);
+    margin-top: 2px;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .badge-cas-1a { background: #e8f0e8; color: #2d5a2d; }
+  .badge-cas-1b { background: #e8eef0; color: #2d4a5a; }
+  .badge-cas-2  { background: #f0ede8; color: #5a4d2d; }
+  .badge-cas-3  { background: #efe1dc; color: #8a3a2c; }
+
+  /* ===== FICHE EFA (vue détail) ===== */
+  .efa-detail {
+    display: none;
+  }
+
+  .detail-section {
+    background: white;
+    border: 1px solid var(--gray-line);
+    border-radius: 3px;
+    margin-bottom: 24px;
+    overflow: hidden;
+  }
+
+  .detail-section-header {
+    background: var(--paper-soft);
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--gray-line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .detail-section-title {
+    font-family: 'Fraunces', serif;
+    font-size: 17px;
+    font-weight: 500;
+  }
+
+  .detail-section-body {
+    padding: 20px;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+  }
+
+  .form-grid.cols-2 { grid-template-columns: 1fr 1fr; }
+  .form-grid.cols-3 { grid-template-columns: 1fr 1fr 1fr; }
+
+  .form-field {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .form-field label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--ink-soft);
+    margin-bottom: 6px;
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    padding: 9px 12px;
+    border: 1px solid var(--gray-line);
+    border-radius: 3px;
+    font-size: 14px;
+    font-family: inherit;
+    background: white;
+    color: var(--ink);
+  }
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus {
+    outline: none;
+    border-color: var(--terracotta);
+  }
+
+  .form-field-help {
+    font-size: 12px;
+    color: var(--ink-soft);
+    margin-top: 4px;
+    line-height: 1.4;
+  }
+
+  /* Sous-tables (sous-cat, IUB, conso) */
+  .subtable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+  }
+  .subtable th {
+    text-align: left;
+    padding: 8px 10px;
+    font-size: 11px;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    border-bottom: 1px solid var(--gray-soft);
+    font-weight: 600;
+  }
+  .subtable td {
+    padding: 10px;
+    border-bottom: 1px solid var(--gray-soft);
+    font-size: 13px;
+  }
+  .subtable input,
+  .subtable select {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid var(--gray-soft);
+    border-radius: 2px;
+    font-size: 13px;
+    font-family: inherit;
+  }
+  .subtable input:focus,
+  .subtable select:focus { outline: none; border-color: var(--terracotta); }
+
+  .subtable .col-num { width: 38px; text-align: center; color: var(--ink-soft); font-family: 'IBM Plex Mono', monospace; }
+  .subtable .col-actions { width: 60px; text-align: right; }
+
+  .icon-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    color: var(--ink-soft);
+    transition: color 0.15s;
+  }
+  .icon-btn:hover { color: var(--terracotta); }
+
+  /* Notation pseudo-feuilles */
+  .leaves {
+    display: inline-flex;
+    gap: 2px;
+    align-items: center;
+    margin-left: 6px;
+  }
+  .leaf {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 50% 0 50% 50%;
+    transform: rotate(45deg);
+    background: var(--gray-line);
+  }
+  .leaf.green { background: var(--green); }
+
+  /* ===== EXPORT ZONE ===== */
+  .export-zone {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 28px;
+    border-radius: 3px;
+    margin-top: 32px;
+  }
+
+  .export-zone-title {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    margin-bottom: 6px;
+  }
+
+  .export-zone-subtitle {
+    font-size: 13px;
+    color: var(--gray-line);
+    margin-bottom: 20px;
+  }
+
+  .export-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .export-btn {
+    background: white;
+    color: var(--ink);
+    border: none;
+    padding: 14px 22px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.15s;
+  }
+  .export-btn:hover { background: var(--paper); transform: translateY(-1px); }
+  .export-btn-icon { font-size: 18px; }
+
+  /* ===== MODAL ===== */
+  .modal-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(12, 24, 33, 0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 24px;
+  }
+  .modal-overlay.show { display: flex; }
+
+  .modal {
+    background: white;
+    border-radius: 4px;
+    max-width: 560px;
+    width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+
+  .modal-header {
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--gray-line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .modal-title {
+    font-family: 'Fraunces', serif;
+    font-size: 19px;
+    font-weight: 500;
+  }
+
+  .modal-close {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--ink-soft);
+    padding: 4px 8px;
+  }
+
+  .modal-body { padding: 24px; }
+
+  .modal-footer {
+    padding: 16px 24px;
+    border-top: 1px solid var(--gray-line);
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+  }
+
+  /* ===== UTILS ===== */
+  .empty-state {
+    text-align: center;
+    padding: 48px 24px;
+    color: var(--ink-soft);
+    font-size: 14px;
+  }
+  .empty-state-title {
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .toast {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 14px 20px;
+    border-radius: 3px;
+    font-size: 14px;
+    z-index: 200;
+    border-left: 3px solid var(--terracotta);
+    display: none;
+    max-width: 360px;
+  }
+  .toast.show { display: block; }
+  .toast.success { border-left-color: var(--green); }
+
+  .loading {
+    text-align: center;
+    padding: 60px 24px;
+    color: var(--ink-soft);
+  }
+
+  /* Responsive léger */
+  @media (max-width: 900px) {
+    .layout { flex-direction: column; }
+    .sidebar { width: 100%; border-right: none; border-bottom: 1px solid var(--gray-line); }
+    .main-content { padding: 24px 20px; }
+    .form-grid.cols-2, .form-grid.cols-3 { grid-template-columns: 1fr; }
+  }
+
+  @media print {
+    .topbar, .sidebar, .toolbar, .export-zone,
+    .detail-section-header button, .icon-btn { display: none !important; }
+    .layout { display: block; }
+    .main-content { padding: 0; }
+    body { background: white; }
+    .detail-section { border: 1px solid #ccc; page-break-inside: avoid; }
+  }
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ============== TOPBAR ============== -->
+<div class="topbar">
+  <div class="topbar-brand">Decretio</div>
+  <div class="topbar-meta">
+    <span class="topbar-user" id="userEmail">—</span>
+    <button class="topbar-logout" onclick="logout()">Déconnexion</button>
+  </div>
+</div>
+
+<!-- ============== LAYOUT ============== -->
+<div class="layout">
+
+  <!-- ============== SIDEBAR ============== -->
+  <aside class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-label">Structure</div>
+      <div class="structure-card" id="structureCard">
+        <div class="structure-name" id="structureName">—</div>
+        <div class="structure-meta" id="structureSiren">—</div>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Navigation</div>
+      <div class="nav-item active" id="navDashboard" onclick="showDashboard()">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+        Tableau de bord
+      </div>
+      <div class="nav-item" id="navExport" onclick="showExport()">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Exports OPERAT
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-label">Aide</div>
+      <div class="nav-item" onclick="showHelp()">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        Méthode ADEME
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============== MAIN ============== -->
+  <main class="main-content" id="mainContent">
+
+    <!-- ===== VUE 1 : DASHBOARD ===== -->
+    <div id="viewDashboard">
+      <div class="page-header">
+        <div class="breadcrumb">Tableau de bord</div>
+        <h1 class="page-title">Patrimoine assujetti</h1>
+        <p class="page-subtitle">Entités fonctionnelles soumises au Dispositif Éco Énergie Tertiaire</p>
+      </div>
+
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="toolbar">
+        <div class="toolbar-left">
+          <input type="text" class="search-input" id="searchInput" placeholder="Rechercher une EFA…" oninput="filterEFA()">
+        </div>
+        <button class="btn" onclick="showNewEFA()">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Nouvelle EFA
+        </button>
+      </div>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>N°</th>
+              <th>Entité fonctionnelle</th>
+              <th>Surface</th>
+              <th>Cas</th>
+              <th>Sous-cat.</th>
+              <th>Année réf.</th>
+              <th>Conso. dispo.</th>
+            </tr>
+          </thead>
+          <tbody id="efaTableBody">
+            <tr><td colspan="7" class="loading">Chargement…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ===== VUE 2 : DÉTAIL EFA ===== -->
+    <div id="viewEFADetail" class="efa-detail">
+      <!-- Rempli dynamiquement -->
+    </div>
+
+    <!-- ===== VUE 3 : EXPORT ===== -->
+    <div id="viewExport" style="display:none">
+      <div class="page-header">
+        <div class="breadcrumb">Exports OPERAT</div>
+        <h1 class="page-title">Génération des fichiers</h1>
+        <p class="page-subtitle">Decretio génère les fichiers CSV au format strict ADEME, prêts à être déposés sur la plateforme OPERAT.</p>
+      </div>
+
+      <!-- ===== SÉLECTION DES EFA À EXPORTER ===== -->
+      <div class="detail-section" style="margin-bottom: 20px;">
+        <div class="detail-section-header">
+          <div class="detail-section-title">📋 Sélection des EFA à exporter</div>
+        </div>
+        <div class="detail-section-body">
+          <div style="display: flex; gap: 12px; align-items: center; margin-bottom: 12px; flex-wrap: wrap;">
+            <button class="btn btn-secondary" type="button" onclick="toggleAllEfaSelection(true)">
+              ☑ Tout sélectionner
+            </button>
+            <button class="btn btn-secondary" type="button" onclick="toggleAllEfaSelection(false)">
+              ☐ Tout désélectionner
+            </button>
+            <input type="text" id="efaFilterInput" placeholder="🔍 Filtrer par nom, cas ou numéro…" 
+                   oninput="filterEfaSelection()" 
+                   style="flex: 1; min-width: 200px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 4px;">
+          </div>
+          <div id="efaSelectionStats" style="font-size: 13px; color: var(--ink-soft); margin-bottom: 12px;">
+            Chargement…
+          </div>
+          <div id="efaSelectionList" style="max-height: 320px; overflow-y: auto; border: 1px solid var(--border); border-radius: 4px; padding: 8px;">
+            <p style="color: var(--ink-soft); padding: 12px;">Aucune EFA chargée. Cliquez sur « Recharger » ci-dessous.</p>
+          </div>
+          <button class="btn btn-secondary" type="button" onclick="renderEfaSelection()" style="margin-top: 12px;">
+            🔄 Recharger la liste
+          </button>
+        </div>
+      </div>
+
+      <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+
+        <div class="detail-section">
+          <div class="detail-section-header">
+            <div class="detail-section-title">CSV — Entités Fonctionnelles Assujetties</div>
+          </div>
+          <div class="detail-section-body">
+            <p style="font-size:13px; color: var(--ink-soft); margin-bottom: 16px;">
+              Format : <code style="font-family:'IBM Plex Mono',monospace; background: var(--paper-soft); padding: 2px 6px; border-radius: 2px; font-size: 12px;">{SIREN}_EFA_{JJMMAAAA}.csv</code><br>
+              Séparateur : point-virgule · <strong>Encodage : Windows-1252 (ANSI)</strong>
+            </p>
+            <p style="font-size:13px; color: var(--ink-soft); margin-bottom: 16px;">
+              ✅ Conforme ADEME v6.0.1 — 44 colonnes officielles, codes courts (1A/PROP_OCCUPANT)
+            </p>
+            <button class="btn btn-terracotta" onclick="exportEFA()">
+              ↓ Télécharger CSV EFA
+            </button>
+          </div>
+        </div>
+
+        <div class="detail-section">
+          <div class="detail-section-header">
+            <div class="detail-section-title">CSV — Consommations annuelles</div>
+          </div>
+          <div class="detail-section-body">
+            <p style="font-size:13px; color: var(--ink-soft); margin-bottom: 16px;">
+              Format : <code style="font-family:'IBM Plex Mono',monospace; background: var(--paper-soft); padding: 2px 6px; border-radius: 2px; font-size: 12px;">{SIREN}_CONSOMMATIONS_{ANNEE}_{JJMMAAAA}.csv</code><br>
+              Séparateur : point-virgule · <strong>Encodage : Windows-1252 (ANSI)</strong>
+            </p>
+            <p style="font-size:13px; color: var(--ink-soft); margin-bottom: 16px;">
+              ✅ Conforme ADEME v9.0.1 — 60 colonnes (1 colonne par énergie × type compteur)
+            </p>
+            <div class="form-field" style="margin-bottom: 16px;">
+              <label>Année à exporter</label>
+              <select id="exportAnnee">
+                <option value="2024">2024 (à déclarer avant le 30/09/2025)</option>
+                <option value="2023">2023</option>
+                <option value="2022">2022</option>
+                <option value="2021">2021</option>
+                <option value="reference">Année de référence (par EFA)</option>
+                <option value="all">Toutes les années</option>
+              </select>
+            </div>
+            <button class="btn btn-terracotta" onclick="exportConso()">
+              ↓ Télécharger CSV Consommations
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="detail-section" style="margin-top: 20px;">
+        <div class="detail-section-header">
+          <div class="detail-section-title">Récapitulatif imprimable</div>
+        </div>
+        <div class="detail-section-body">
+          <p style="font-size:13px; color: var(--ink-soft); margin-bottom: 16px;">
+            Document de synthèse à destination du client (audit interne, suivi, archivage).
+            Ce document n'est <strong>pas</strong> une attestation OPERAT officielle.
+          </p>
+          <button class="btn btn-secondary" onclick="window.print()">
+            ⎙ Imprimer / Exporter PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="detail-section" style="margin-top: 20px; background: var(--paper-soft);">
+        <div class="detail-section-body">
+          <p style="font-size:13px; line-height: 1.7;">
+            <strong>📌 Rappel important.</strong>
+            Decretio prépare vos fichiers de déclaration. La <strong>validation officielle</strong>, le <strong>calcul de l'ajustement climatique</strong> et la <strong>notation Éco Énergie Tertiaire</strong> sont effectués par <strong>OPERAT</strong> (ADEME) après dépôt des fichiers. Decretio ne se substitue pas à la plateforme officielle.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- ============== TOAST ============== -->
+<div class="toast" id="toast"></div>
+
+<!-- ============== MODAL Sous-catégorie ============== -->
+<div class="modal-overlay" id="modalSousCat">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-title">Ajouter une sous-catégorie d'activité</div>
+      <button class="modal-close" onclick="closeModal('modalSousCat')">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-field" style="margin-bottom: 16px;">
+        <label>Catégorie d'activité</label>
+        <select id="newSCCategorie" onchange="loadSousCategoriesForCat()"></select>
+        <div class="form-field-help">Référentiel ADEME — Segmentation 09/2025</div>
+      </div>
+      <div class="form-field" style="margin-bottom: 16px;">
+        <label>Sous-catégorie d'activité</label>
+        <select id="newSCSousCategorie"></select>
+      </div>
+      <div class="form-grid cols-2" style="margin-bottom: 16px;">
+        <div class="form-field">
+          <label>Surface (m²)</label>
+          <input type="number" id="newSCSurface" min="0" step="1">
+        </div>
+        <div class="form-field">
+          <label>Activité principale ?</label>
+          <select id="newSCPrincipale">
+            <option value="false">Non</option>
+            <option value="true">Oui</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-grid cols-2">
+        <div class="form-field">
+          <label>Chauffée</label>
+          <select id="newSCChauffee">
+            <option value="true">Oui</option>
+            <option value="false">Non</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label>Refroidie</label>
+          <select id="newSCRefroidie">
+            <option value="false">Non</option>
+            <option value="true">Oui</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('modalSousCat')">Annuler</button>
+      <button class="btn" onclick="saveSousCategorie()">Enregistrer</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============== MODAL IUB ============== -->
+<div class="modal-overlay" id="modalIUB">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-title">Ajouter un IUB (Identifiant Unique Bâtimentaire)</div>
+      <button class="modal-close" onclick="closeModal('modalIUB')">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-field" style="margin-bottom: 16px;">
+        <label>Référence cadastrale</label>
+        <input type="text" id="newIUBCadastre" placeholder="ex : 93999 AB 0001">
+        <div class="form-field-help">Récupérable sur Géoportail (cadastre.gouv.fr)</div>
+      </div>
+      <div class="form-field" style="margin-bottom: 16px;">
+        <label>Dénomination du bâtiment</label>
+        <input type="text" id="newIUBDenom" placeholder="ex : HOTEL_DE_VILLE_PRINCIPAL">
+        <div class="form-field-help">Doit être uniforme entre EFA d'un même bâtiment en multi-occupation</div>
+      </div>
+      <div class="form-field" style="margin-bottom: 16px;">
+        <label>N° de lot</label>
+        <input type="text" id="newIUBLot" placeholder="ex : 1, A, Lot 3…">
+      </div>
+      <div class="form-field">
+        <label>Identifiant RNB (facultatif)</label>
+        <input type="text" id="newIUBRNB" placeholder="ex : BDNB-XXXXXX">
+        <div class="form-field-help">Référentiel National des Bâtiments — depuis juin 2025</div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('modalIUB')">Annuler</button>
+      <button class="btn" onclick="saveIUB()">Enregistrer</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============== MODAL Conso ============== -->
+<div class="modal-overlay" id="modalConso">
+  <div class="modal">
+    <div class="modal-header">
+      <div class="modal-title">Ajouter une consommation</div>
+      <button class="modal-close" onclick="closeModal('modalConso')">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-grid cols-2" style="margin-bottom: 16px;">
+        <div class="form-field">
+          <label>Année</label>
+          <input type="number" id="newConsoAnnee" min="2010" max="2025" value="2024">
+        </div>
+        <div class="form-field">
+          <label>Année de référence ?</label>
+          <select id="newConsoIsRef">
+            <option value="false">Non — année déclarée</option>
+            <option value="true">Oui — année de référence</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-field" style="margin-bottom: 16px;">
+        <label>Type d'énergie</label>
+        <select id="newConsoEnergie">
+          <option value="electricite">Électricité</option>
+          <option value="gaz_naturel">Gaz naturel</option>
+          <option value="fioul">Fioul</option>
+          <option value="propane">Propane</option>
+          <option value="butane">Butane</option>
+          <option value="reseau_chaleur">Réseau de chaleur</option>
+          <option value="reseau_froid">Réseau de froid</option>
+          <option value="bois_buches">Bois - bûches</option>
+          <option value="bois_granules">Bois - granulés</option>
+          <option value="bois_plaquettes">Bois - plaquettes</option>
+          <option value="charbon">Charbon</option>
+          <option value="gazole_non_routier">Gazole non routier</option>
+        </select>
+      </div>
+      <div class="form-field" style="margin-bottom: 16px;">
+        <label>Type de comptage (ADEME)</label>
+        <select id="newConsoCompteur">
+          <option value="individuelle">Individuelle (équipements de l'occupant)</option>
+          <option value="repartie">Répartie (chauffage central, clim partagée…)</option>
+          <option value="communs">Espaces communs (au tantième)</option>
+        </select>
+        <div class="form-field-help">Conforme à la déclaration en 3 colonnes OPERAT</div>
+      </div>
+      <div class="form-field" style="margin-bottom: 16px;">
+        <label>Consommation (kWh PCI)</label>
+        <input type="number" id="newConsoKwh" min="0" step="0.01">
+      </div>
+      <div class="form-field">
+        <label>Référence du compteur (facultatif)</label>
+        <input type="text" id="newConsoRefCompteur" placeholder="ex : PDL N°123456789">
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('modalConso')">Annuler</button>
+      <button class="btn" onclick="saveConso()">Enregistrer</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============== Configuration Supabase ============== -->
+<script>
+  const SUPABASE_URL = 'https://ppkhayzqtzlmmnprvmyq.supabase.co';
+  const SUPABASE_ANON_KEY = 'sb_publishable_8J0TvEqWjJIPiBUtpUvkHA_rR9WDbvM';
+</script>
+
+<!-- ============== Application JS ============== -->
+<script src="app.js"></script>
+
+</body>
+</html>

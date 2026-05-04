@@ -1,0 +1,2270 @@
+[
+  {
+    "libelle": "Local vacant",
+    "sous_categories": [
+      {
+        "code": "SCAP0001",
+        "libelle": "Local vacant"
+      }
+    ]
+  },
+  {
+    "libelle": "Accueil petite enfance",
+    "sous_categories": [
+      {
+        "code": "SCAP0100",
+        "libelle": "Accueil petite enfance - Valeur par défaut"
+      },
+      {
+        "code": "SCAP0101",
+        "libelle": "Accueil petite enfance – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP0102",
+        "libelle": "Accueil petite enfance - Crèche"
+      },
+      {
+        "code": "SCAP0103",
+        "libelle": "Accueil petite enfance - Halte garderie"
+      }
+    ]
+  },
+  {
+    "libelle": "Audiovisuel - Radio",
+    "sous_categories": [
+      {
+        "code": "SCAP020100",
+        "libelle": "Radio - Valeur par défaut"
+      },
+      {
+        "code": "SCAP020101",
+        "libelle": "Radio - Administration et rédaction"
+      },
+      {
+        "code": "SCAP020102",
+        "libelle": "Radio - Studio d’enregistrement et de diffusion d’émissions radiophoniques"
+      }
+    ]
+  },
+  {
+    "libelle": "Audiovisuel - Télévision et production cinéma",
+    "sous_categories": [
+      {
+        "code": "SCAP020200",
+        "libelle": "Télévision et production cinéma – Valeur par défaut"
+      },
+      {
+        "code": "SCAP020201",
+        "libelle": "Télévision et production cinéma – Administration et rédaction"
+      },
+      {
+        "code": "SCAP020202",
+        "libelle": "Télévision et production cinéma – Studio d’enregistrement et de diffusion d’émissions télévisées"
+      },
+      {
+        "code": "SCAP020204",
+        "libelle": "Télévision et production cinéma – Studio de cinéma"
+      },
+      {
+        "code": "SCAP020205",
+        "libelle": "Télévision et production cinéma – Studio d’animation"
+      }
+    ]
+  },
+  {
+    "libelle": "Blanchisserie dite \"industrielle\"",
+    "sous_categories": [
+      {
+        "code": "SCAP0300",
+        "libelle": "Blanchisserie industrielle - Valeur par défaut"
+      },
+      {
+        "code": "SCAP0301",
+        "libelle": "Blanchisserie industrielle - Administration et bureaux (bureaux standard)"
+      },
+      {
+        "code": "SCAP0302",
+        "libelle": "Blanchisserie industrielle - Stockage & Chargement"
+      },
+      {
+        "code": "SCAP0303",
+        "libelle": "Blanchisserie industrielle - Lavage, Séchage & Finition"
+      }
+    ]
+  },
+  {
+    "libelle": "Bureaux - Services Publics - Banque",
+    "sous_categories": [
+      {
+        "code": "SCAP0400",
+        "libelle": "Bureaux - Services Publics - Banques - Valeur par défaut"
+      },
+      {
+        "code": "SCAP0401",
+        "libelle": "Bureaux - Bureaux standards (cloisonnés - attribués)"
+      },
+      {
+        "code": "SCAP0402",
+        "libelle": "Bureaux - Open Space (non cloisonné - attribué)"
+      },
+      {
+        "code": "SCAP0403",
+        "libelle": "Bureaux - Flex Office (non cloisonné - non attribué)"
+      },
+      {
+        "code": "SCAP0404",
+        "libelle": "Bureaux - Espace Co-Working"
+      },
+      {
+        "code": "SCAP0405",
+        "libelle": "Bureaux - Salle Haute Intensité – Salle de marché"
+      },
+      {
+        "code": "SCAP0406",
+        "libelle": "Bureaux - Salle Haute Intensité – Centre d’appel"
+      },
+      {
+        "code": "SCAP0407",
+        "libelle": "Bureaux - Zone d'accueil du public"
+      },
+      {
+        "code": "SCAP0408",
+        "libelle": "Bureaux - Grande salle de réunion - Auditorium - Amphithéâtre"
+      },
+      {
+        "code": "SCAP0409",
+        "libelle": "Bureaux - Zone d'archives - Sans contrôle hygrométrique"
+      },
+      {
+        "code": "SCAP0410",
+        "libelle": "Bureaux - Centre Documentaire"
+      },
+      {
+        "code": "SCAP0412",
+        "libelle": "Banque - Zone de guichets bancaires (accueil personnalisé)"
+      },
+      {
+        "code": "SCAP0413",
+        "libelle": "Banque - Zone de guichets automatiques"
+      },
+      {
+        "code": "SCAP050100",
+        "libelle": "Commerce de gros - Valeur par défaut"
+      },
+      {
+        "code": "SCAP050101",
+        "libelle": "Commerce de gros - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP050102",
+        "libelle": "Commerce de gros - Primeur - Zone en température dirigée"
+      },
+      {
+        "code": "SCAP050103",
+        "libelle": "Commerce de gros - Boucherie - Zone en température dirigée"
+      },
+      {
+        "code": "SCAP050104",
+        "libelle": "Commerce de gros - Charcuterie et salaison - Zone en température dirigée"
+      },
+      {
+        "code": "SCAP050105",
+        "libelle": "Commerce de gros - Volaille et gibier - Zone en température dirigée"
+      },
+      {
+        "code": "SCAP050106",
+        "libelle": "Commerce de gros - Crèmerie et Fromagerie - Zone en température dirigée"
+      },
+      {
+        "code": "SCAP050107",
+        "libelle": "Commerce de gros - Produits de la mer - Zone en température dirigée"
+      },
+      {
+        "code": "SCAP050108",
+        "libelle": "Commerce de gros - Autres produits alimentaires - Zone en température dirigée"
+      },
+      {
+        "code": "SCAP050109",
+        "libelle": "Commerce de gros - Fleurs et végétaux - Zone en température dirigée"
+      },
+      {
+        "code": "SCAP050110",
+        "libelle": "Commerce de gros - Produits non périssables - Zone en température ambiante"
+      },
+      {
+        "code": "SCAP050111",
+        "libelle": "Commerce de gros - Zone de présentation en température ambiante"
+      },
+      {
+        "code": "SCAP050200",
+        "libelle": "GSA - Supérette - Valeur par défaut"
+      },
+      {
+        "code": "SCAP050201",
+        "libelle": "GSA - Supérette - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP050202",
+        "libelle": "GSA - Supérette - Réserve et Drive - Température ambiante"
+      },
+      {
+        "code": "SCAP050203",
+        "libelle": "GSA - Supérette - Réserve et Drive - Froid positif"
+      },
+      {
+        "code": "SCAP050204",
+        "libelle": "GSA - Supérette - Réserve et Drive - Froid négatif"
+      },
+      {
+        "code": "SCAP050205",
+        "libelle": "GSA - Supérette - Zone de vente - Froid positif et négatif"
+      },
+      {
+        "code": "SCAP050206",
+        "libelle": "GSA - Supérette - Zone de vente - Température ambiante"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce - Grande Surface Alimentaire - Petit supermarché (400 m² ≤ surface de vente < 1 000 m²)",
+    "sous_categories": [
+      {
+        "code": "SCAP050300",
+        "libelle": "GSA - Petit supermarché - Valeur par défaut"
+      },
+      {
+        "code": "SCAP050301",
+        "libelle": "GSA - Petit supermarché - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP050302",
+        "libelle": "GSA - Petit supermarché - Réserve et Drive - Température ambiante"
+      },
+      {
+        "code": "SCAP050303",
+        "libelle": "GSA - Petit supermarché - Réserve et Drive - Froid positif"
+      },
+      {
+        "code": "SCAP050304",
+        "libelle": "GSA - Petit supermarché - Réserve et Drive - Froid négatif"
+      },
+      {
+        "code": "SCAP050305",
+        "libelle": "GSA - Petit supermarché - Zone de préparation - Température dirigée froid positif"
+      },
+      {
+        "code": "SCAP050312",
+        "libelle": "GSA - Petit supermarché - Zone de préparation - Cuisson"
+      },
+      {
+        "code": "SCAP050306",
+        "libelle": "GSA - Petit supermarché - Zone de vente - Primeur"
+      },
+      {
+        "code": "SCAP050307",
+        "libelle": "GSA - Petit supermarché - Zone de vente - Produits frais et surgelés"
+      },
+      {
+        "code": "SCAP050308",
+        "libelle": "GSA - Petit supermarché - Zone de vente - Produits de grande consommation : épicerie, boissons, produit d'entretien de la personne et de la maison"
+      },
+      {
+        "code": "SCAP050309",
+        "libelle": "GSA - Petit supermarché - Zone de vente - Textile, bazar, maison et bricolage"
+      },
+      {
+        "code": "SCAP050313",
+        "libelle": "GSA - Petit supermarché - Zone de vente - Electroménager et média"
+      },
+      {
+        "code": "SCAP050314",
+        "libelle": "GSA - Petit supermarché - Accueil et zone de caisses"
+      },
+      {
+        "code": "SCAP050315",
+        "libelle": "GSA - Petit supermarché - Zone technique de compactage des déchets"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce - Grande Surface Alimentaire - Grand supermarché (1 000 m² ≤ surface de vente < 3 000 m²)",
+    "sous_categories": [
+      {
+        "code": "SCAP050400",
+        "libelle": "GSA - Grand supermarché - Valeur par défaut"
+      },
+      {
+        "code": "SCAP050401",
+        "libelle": "GSA - Grand supermarché - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP050402",
+        "libelle": "GSA - Grand supermarché - Réserve et Drive - Température ambiante"
+      },
+      {
+        "code": "SCAP050403",
+        "libelle": "GSA - Grand supermarché - Réserve et Drive - Froid positif"
+      },
+      {
+        "code": "SCAP050404",
+        "libelle": "GSA - Grand supermarché - Réserve et Drive - Froid négatif"
+      },
+      {
+        "code": "SCAP050405",
+        "libelle": "GSA - Grand supermarché - Zone de préparation - Température dirigée froid positif"
+      },
+      {
+        "code": "SCAP050412",
+        "libelle": "GSA - Grand supermarché - Zone de préparation - Cuisson"
+      },
+      {
+        "code": "SCAP050406",
+        "libelle": "GSA - Grand supermarché - Zone de vente - Primeur"
+      },
+      {
+        "code": "SCAP050407",
+        "libelle": "GSA - Grand supermarché - Zone de vente - Produits frais et surgelés"
+      },
+      {
+        "code": "SCAP050408",
+        "libelle": "GSA - Grand supermarché - Zone de vente - Produits de grande consommation : épicerie, boissons, produits d'entretien de la personne et de la maison"
+      },
+      {
+        "code": "SCAP050409",
+        "libelle": "GSA - Grand supermarché - Zone de vente - Textile, bazar, maison et bricolage"
+      },
+      {
+        "code": "SCAP050413",
+        "libelle": "GSA - Grand supermarché - Zone de vente - Electroménager et média"
+      },
+      {
+        "code": "SCAP050414",
+        "libelle": "GSA - Grand supermarché - Accueil et zone de caisses"
+      },
+      {
+        "code": "SCAP050415",
+        "libelle": "GSA - Grand supermarché - Zone technique de compactage des déchets"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce - Grande Surface Alimentaire - Hypermarché (surface de vente ≥ 3000 m²)",
+    "sous_categories": [
+      {
+        "code": "SCAP050500",
+        "libelle": "GSA - Hypermarché - Valeur par défaut"
+      },
+      {
+        "code": "SCAP050501",
+        "libelle": "GSA - Hypermarché - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP050502",
+        "libelle": "GSA - Hypermarché - Réserve et Drive - Température ambiante"
+      },
+      {
+        "code": "SCAP050503",
+        "libelle": "GSA - Hypermarché - Réserve et Drive - Froid positif"
+      },
+      {
+        "code": "SCAP050504",
+        "libelle": "GSA - Hypermarché - Réserve et Drive - Froid négatif"
+      },
+      {
+        "code": "SCAP050505",
+        "libelle": "GSA - Hypermarché - Zone de préparation - Température dirigée froid positif"
+      },
+      {
+        "code": "SCAP050512",
+        "libelle": "GSA - Hypermarché - Zone de préparation - Cuisson"
+      },
+      {
+        "code": "SCAP050506",
+        "libelle": "GSA - Hypermarché - Zone de vente - Primeur"
+      },
+      {
+        "code": "SCAP050507",
+        "libelle": "GSA - Hypermarché - Zone de vente - Produits frais et surgelés"
+      },
+      {
+        "code": "SCAP050508",
+        "libelle": "GSA - Hypermarché - Zone de vente - Produits de grande consommation : épicerie, boissons, produits d'entretien de la personne et de la maison"
+      },
+      {
+        "code": "SCAP050509",
+        "libelle": "GSA - Hypermarché - Zone de vente - Textile, bazar, maison et bricolage"
+      },
+      {
+        "code": "SCAP050513",
+        "libelle": "GSA - Hypermarché - Zone de vente - Electroménager et média"
+      },
+      {
+        "code": "SCAP050514",
+        "libelle": "GSA - Hypermarché - Accueil et zone de caisses"
+      },
+      {
+        "code": "SCAP050515",
+        "libelle": "GSA - Hypermarché - Zone technique de compactage des déchets"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce - Grande Surface de Bricolage (GSB) et Négoce et distribution de matériaux de construction",
+    "sous_categories": [
+      {
+        "code": "SCAP050600",
+        "libelle": "GSB et Négoce et distribution de matériaux de construction - Valeur par défaut"
+      },
+      {
+        "code": "SCAP050601",
+        "libelle": "GSB et Négoce et distribution de matériaux de construction - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP050602",
+        "libelle": "GSB et Négoce et distribution de matériaux de construction - Réserve température ambiante"
+      },
+      {
+        "code": "SCAP050603",
+        "libelle": "GSB et Négoce et distribution de matériaux de construction - Zone de vente non électro-intensive"
+      },
+      {
+        "code": "SCAP050604",
+        "libelle": "GSB et Négoce et distribution de matériaux de construction - Zone de vente électro-intensive"
+      },
+      {
+        "code": "SCAP050605",
+        "libelle": "GSB et Négoce et distribution de matériaux de construction - Zone découpe matériaux"
+      },
+      {
+        "code": "SCAP050606",
+        "libelle": "GSB et Négoce et distribution de matériaux de construction - Atelier cours de bricolage"
+      },
+      {
+        "code": "SCAP050607",
+        "libelle": "GSB et Négoce et distribution de matériaux de construction - Cour matériaux couverte (espace d'exposition éclairé et non chauffé)"
+      },
+      {
+        "code": "SCAP050608",
+        "libelle": "GSB et Négoce et distribution de matériaux de construction - Cour matériaux non couverte"
+      },
+      {
+        "code": "SCAP050609",
+        "libelle": "GSB et Négoce et distribution de matériaux de construction - Drive"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce - Grande Surface Spécialisée - Equipement de la personne et loisirs (surface de vente ≥ 800 m²)",
+    "sous_categories": [
+      {
+        "code": "SCAP050700",
+        "libelle": "GSS - Equipement de la personne et Loisirs - Valeur par défaut"
+      },
+      {
+        "code": "SCAP050701",
+        "libelle": "GSS - Equipement de la personne et loisirs - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP050706",
+        "libelle": "GSS - Equipement de la personne et loisirs - Zone de réserve - Température ambiante"
+      },
+      {
+        "code": "SCAP050702",
+        "libelle": "GSS - Equipement de la personne et loisirs - Zone de vente - Equipement de la personne (Vêtements, Lingerie, Linge de maison, Chaussures, Maroquinerie et bagages)"
+      },
+      {
+        "code": "SCAP050703",
+        "libelle": "GSS - Equipement de la personne et loisirs - Zone de vente - Sport et Outdoor"
+      },
+      {
+        "code": "SCAP050704",
+        "libelle": "GSS - Equipement de la personne et loisirs - Zone de vente - Culture, Média et Loisirs (Librairie, téléphonie, produits culturels et technologiques, jeux et loisirs)"
+      },
+      {
+        "code": "SCAP050705",
+        "libelle": "GSS - Equipement de la personne et loisirs - Zone de vente - Santé, Soins et Beauté (Pharmacie, Parapharmacie, Opticien, Beauté et bien-être, Parfumerie...)"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce - Grande Surface Spécialisée - Equipement de la maison (surface de vente ≥ 800 m²)",
+    "sous_categories": [
+      {
+        "code": "SCAP050800",
+        "libelle": "GSS - Equipement de la maison - Valeur par défaut"
+      },
+      {
+        "code": "SCAP050801",
+        "libelle": "GSS - Equipement de la maison - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP050806",
+        "libelle": "GSS - Equipement de la maison - Zone de réserve - Température ambiante"
+      },
+      {
+        "code": "SCAP050802",
+        "libelle": "GSS - Equipement de la maison - Zone de vente - Ameublement, Cuisine, Salle de bains, Art de la table"
+      },
+      {
+        "code": "SCAP050803",
+        "libelle": "GSS - Equipement de la maison - Zone de vente - Electroménager et audio-vidéo"
+      },
+      {
+        "code": "SCAP050804",
+        "libelle": "GSS - Equipement de la maison - Zone de vente - Jardinerie et Animalerie"
+      },
+      {
+        "code": "SCAP050805",
+        "libelle": "GSS - Equipement de la maison - Zone de vente - Luminaires"
+      },
+      {
+        "code": "SCAP050900",
+        "libelle": "GSS - Equipement automobile et moto - Valeur par défaut"
+      },
+      {
+        "code": "SCAP050901",
+        "libelle": "GSS - Equipement automobile et moto - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP050902",
+        "libelle": "GSS - Equipement automobile et moto - Zone de vente"
+      },
+      {
+        "code": "SCAP050903",
+        "libelle": "GSS - Equipement automobile et moto - Zone ateliers"
+      },
+      {
+        "code": "SCAP050904",
+        "libelle": "GSS - Equipement automobile et moto - Zone de réserve"
+      },
+      {
+        "code": "SCAP051000",
+        "libelle": "Parties communes des centres commerciaux et des galeries commerciales - Valeur par défaut"
+      },
+      {
+        "code": "SCAP051001",
+        "libelle": "Parties communes des centres commerciaux et des galeries commerciales - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP051002",
+        "libelle": "Parties communes des centres commerciaux et des galeries commerciales - Zone accessible au public"
+      },
+      {
+        "code": "SCAP051003",
+        "libelle": "Parties communes des centres commerciaux et des galeries commerciales - Zone technique"
+      },
+      {
+        "code": "SCAP051004",
+        "libelle": "Parties communes des centres commerciaux et des galeries commerciales - Poste central de sécurité ou de sûreté"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce et service de détail - Equipement de la personne et loisirs (surface de vente < 800 m²)",
+    "sous_categories": [
+      {
+        "code": "SCAP051100",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Valeur par défaut"
+      },
+      {
+        "code": "SCAP051101",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP051102",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Accessoire de mode (Bijouterie, ...)"
+      },
+      {
+        "code": "SCAP051104",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Culture, Média et Loisirs (Libraire, produits culturels, jeux et loisirs...)"
+      },
+      {
+        "code": "SCAP051105",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Equipement de la personne (Vêtements, lingerie, linge de maison, chaussures, maroquinerie et bagages...)"
+      },
+      {
+        "code": "SCAP051106",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Numérique et téléphonie"
+      },
+      {
+        "code": "SCAP051107",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Santé, Soins (Pharmacie, Parapharmacie)"
+      },
+      {
+        "code": "SCAP051115",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Santé Optique - Audioprothésiste"
+      },
+      {
+        "code": "SCAP051116",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Bien-être et soins de la personne (Spa, Salon d'esthétique, Massage, Coiffure)"
+      },
+      {
+        "code": "SCAP051117",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Produits de beauté"
+      },
+      {
+        "code": "SCAP051108",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Service Equipement de la personne (Cordonnerie, Couturier, ...)"
+      },
+      {
+        "code": "SCAP051109",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Service Conseil (Agence de voyages...)"
+      },
+      {
+        "code": "SCAP051110",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Service Laverie automatique"
+      },
+      {
+        "code": "SCAP051111",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Service Pressing"
+      },
+      {
+        "code": "SCAP051113",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Sport et Outdoor"
+      },
+      {
+        "code": "SCAP051114",
+        "libelle": "Commerce et service de détail - Equipement de la personne et loisirs - Réserve"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce et service de détail - Equipement de la maison (surface de vente < 800 m²)",
+    "sous_categories": [
+      {
+        "code": "SCAP051200",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Valeur par défaut"
+      },
+      {
+        "code": "SCAP051201",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP051212",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Réserve"
+      },
+      {
+        "code": "SCAP051202",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Ameublement"
+      },
+      {
+        "code": "SCAP051203",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Animalerie"
+      },
+      {
+        "code": "SCAP051204",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Art de la table"
+      },
+      {
+        "code": "SCAP051205",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Bricolage, Décoration"
+      },
+      {
+        "code": "SCAP051206",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Cuisine, Salle de bains"
+      },
+      {
+        "code": "SCAP051207",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Electroménager, Vidéo et Hifi"
+      },
+      {
+        "code": "SCAP051208",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Fleuriste"
+      },
+      {
+        "code": "SCAP051209",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Jardinerie"
+      },
+      {
+        "code": "SCAP051210",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Luminaires"
+      },
+      {
+        "code": "SCAP051211",
+        "libelle": "Commerce et service de détail - Equipement de la maison - Service et réparation de produits et équipements"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce et service de détail - Alimentaire",
+    "sous_categories": [
+      {
+        "code": "SCAP051300",
+        "libelle": "Commerce et service de détail - Alimentaire - Valeur par défaut"
+      },
+      {
+        "code": "SCAP051301",
+        "libelle": "Commerce et service de détail - Alimentaire - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP051302",
+        "libelle": "Commerce et service de détail - Alimentaire - Boucherie, Charcuterie"
+      },
+      {
+        "code": "SCAP051303",
+        "libelle": "Commerce et service de détail - Alimentaire - Boulangerie, Pâtisserie"
+      },
+      {
+        "code": "SCAP051304",
+        "libelle": "Commerce et service de détail - Alimentaire - Chocolatier, Confiseur"
+      },
+      {
+        "code": "SCAP051305",
+        "libelle": "Commerce et service de détail - Alimentaire - Epicerie, Caviste"
+      },
+      {
+        "code": "SCAP051306",
+        "libelle": "Commerce et service de détail - Alimentaire - Fromagerie, Crèmerie"
+      },
+      {
+        "code": "SCAP051307",
+        "libelle": "Commerce et service de détail - Alimentaire - Primeur"
+      },
+      {
+        "code": "SCAP051308",
+        "libelle": "Commerce et service de détail - Alimentaire - Surgelés"
+      },
+      {
+        "code": "SCAP051309",
+        "libelle": "Commerce et service de détail - Alimentaire - Charcutier, Traiteur"
+      },
+      {
+        "code": "SCAP051310",
+        "libelle": "Commerce et service de détail - Alimentaire - Réserve froid négatif"
+      },
+      {
+        "code": "SCAP051311",
+        "libelle": "Commerce et service de détail - Alimentaire - Réserve froid positif"
+      },
+      {
+        "code": "SCAP051312",
+        "libelle": "Commerce et service de détail - Alimentaire - Réserve Température ambiante"
+      },
+      {
+        "code": "SCAP051313",
+        "libelle": "Commerce et service de détail - Alimentaire - Glacier"
+      },
+      {
+        "code": "SCAP051314",
+        "libelle": "Commerce et service de détail - Alimentaire - Pâtisserie"
+      },
+      {
+        "code": "SCAP051315",
+        "libelle": "Commerce et service de détail - Alimentaire - Poissonnerie-Marée"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce - Halles et marché couvert",
+    "sous_categories": [
+      {
+        "code": "SCAP051400",
+        "libelle": "Halles et marché couvert - Valeur par défaut"
+      },
+      {
+        "code": "SCAP051401",
+        "libelle": "Halles et marché couvert - Parties communes (mail et locaux techniques)"
+      },
+      {
+        "code": "SCAP051402",
+        "libelle": "Halles et marché couvert - Etal ou stand avec meubles de froid"
+      },
+      {
+        "code": "SCAP051403",
+        "libelle": "Halles et marché couvert - Etal ou stand sans meubles de froid"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce - Drive isolé alimentaire",
+    "sous_categories": [
+      {
+        "code": "SCAP051505",
+        "libelle": "Drive isolé alimentaire - Valeur par défaut"
+      },
+      {
+        "code": "SCAP051500",
+        "libelle": "Drive isolé alimentaire - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP051501",
+        "libelle": "Drive isolé alimentaire - Accueil et zone de caisses"
+      },
+      {
+        "code": "SCAP051502",
+        "libelle": "Drive isolé alimentaire - Réserve et Drive - Froid négatif"
+      },
+      {
+        "code": "SCAP051503",
+        "libelle": "Drive isolé alimentaire - Réserve et Drive - Froid positif"
+      },
+      {
+        "code": "SCAP051504",
+        "libelle": "Drive isolé alimentaire - Réserve et Drive - Température ambiante"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce - Drive isolé non-alimentaire",
+    "sous_categories": [
+      {
+        "code": "SCAP051603",
+        "libelle": "Drive isolé non-alimentaire - Valeur par défaut"
+      },
+      {
+        "code": "SCAP051600",
+        "libelle": "Drive isolé non-alimentaire - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP051601",
+        "libelle": "Drive isolé non-alimentaire - Accueil et zone de caisses"
+      },
+      {
+        "code": "SCAP051602",
+        "libelle": "Drive isolé non-alimentaire - Réserve et Drive - Température ambiante"
+      }
+    ]
+  },
+  {
+    "libelle": "Commerce - Grands Magasins",
+    "sous_categories": [
+      {
+        "code": "SCAP051716",
+        "libelle": "Grands Magasins - Valeur par défaut"
+      },
+      {
+        "code": "SCAP051700",
+        "libelle": "Grands Magasins - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP051701",
+        "libelle": "Grands Magasins - Zone d'accueil ou de circulation du public"
+      },
+      {
+        "code": "SCAP051702",
+        "libelle": "Grands Magasins - Réserve"
+      },
+      {
+        "code": "SCAP051703",
+        "libelle": "Grands Magasins - Poste central de sécurité ou de sûreté"
+      },
+      {
+        "code": "SCAP051704",
+        "libelle": "Grands Magasins - Ameublement"
+      },
+      {
+        "code": "SCAP051705",
+        "libelle": "Grands Magasins - Art de la table"
+      },
+      {
+        "code": "SCAP051706",
+        "libelle": "Grands Magasins - Bricolage, Décoration"
+      },
+      {
+        "code": "SCAP051707",
+        "libelle": "Grands Magasins - Cuisine, Salle de bains"
+      },
+      {
+        "code": "SCAP051708",
+        "libelle": "Grands Magasins - Electroménager, Vidéo et Hifi"
+      },
+      {
+        "code": "SCAP051709",
+        "libelle": "Grands Magasins - Luminaires"
+      },
+      {
+        "code": "SCAP051710",
+        "libelle": "Grands Magasins - Accessoire de mode (Bijouterie, ...)"
+      },
+      {
+        "code": "SCAP051711",
+        "libelle": "Grands Magasins - Culture, Média et Loisirs (Libraire, produits culturels, jeux et loisirs...)"
+      },
+      {
+        "code": "SCAP051712",
+        "libelle": "Grands Magasins - Equipement de la personne (Vêtements, lingerie, linge de maison, chaussures, maroquinerie et bagages...)"
+      },
+      {
+        "code": "SCAP051713",
+        "libelle": "Grands Magasins - Numérique et téléphonie"
+      },
+      {
+        "code": "SCAP051714",
+        "libelle": "Grands Magasins - Produits de beauté"
+      },
+      {
+        "code": "SCAP051715",
+        "libelle": "Grands Magasins - Sport et Outdoor"
+      }
+    ]
+  },
+  {
+    "libelle": "Culture et spectacles - Bibliothèque, médiathèque et service d’archives",
+    "sous_categories": [
+      {
+        "code": "SCAP060100",
+        "libelle": "Bibliothèque, médiathèque et service d’archives – Valeur par défaut"
+      },
+      {
+        "code": "SCAP060101",
+        "libelle": "Bibliothèque, médiathèque et service d’archives – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP060102",
+        "libelle": "Bibliothèque, médiathèque et service d’archives – ERP - Salle de lecture, d’exposition, de conférences, hall d'accueil"
+      },
+      {
+        "code": "SCAP060103",
+        "libelle": "Bibliothèque, médiathèque et service d’archives – Zone de conservation et de traitement des collections avec contrôle climatique complet (température et hygrométrie)"
+      },
+      {
+        "code": "SCAP060104",
+        "libelle": "Bibliothèque, médiathèque et service d’archives – Zone de conservation des collections sans contrôle hygrométrique"
+      }
+    ]
+  },
+  {
+    "libelle": "Culture et spectacles - Musée ou centre d'art avec protection patrimoniale",
+    "sous_categories": [
+      {
+        "code": "SCAP060200",
+        "libelle": "Musée ou centre d'art avec protection patrimoniale - Valeur par défaut"
+      },
+      {
+        "code": "SCAP060201",
+        "libelle": "Musée ou centre d'art avec protection patrimoniale - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP060202",
+        "libelle": "Musée ou centre d'art avec protection patrimoniale - Salle d'exposition (tout type de traitement d'air)"
+      },
+      {
+        "code": "SCAP060203",
+        "libelle": "Musée ou centre d'art avec protection patrimoniale - Zone de conservation des collections avec contrôle climatique complet (température et hygrométrie)"
+      },
+      {
+        "code": "SCAP060204",
+        "libelle": "Musée ou centre d'art avec protection patrimoniale - Zone de conservation des collections sans contrôle hygrométrique"
+      },
+      {
+        "code": "SCAP060205",
+        "libelle": "Musée ou centre d'art avec protection patrimoniale– Salle d'animation audiovisuelle"
+      }
+    ]
+  },
+  {
+    "libelle": "Culture et spectacles - Musée ou centre d'art sans protection patrimoniale",
+    "sous_categories": [
+      {
+        "code": "SCAP060300",
+        "libelle": "Musée ou centre d'art sans protection patrimoniale - Valeur par défaut"
+      },
+      {
+        "code": "SCAP060301",
+        "libelle": "Musée ou centre d'art sans protection patrimoniale - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP060302",
+        "libelle": "Musée ou centre d'art sans protection patrimoniale - Salle d'exposition (tout type de traitement d'air)"
+      },
+      {
+        "code": "SCAP060303",
+        "libelle": "Musée ou centre d'art sans protection patrimoniale - Zone de conservation des collections avec contrôle climatique complet (température et hygrométrie)"
+      },
+      {
+        "code": "SCAP060304",
+        "libelle": "Musée ou centre d'art sans protection patrimoniale - Zone de conservation des collections sans contrôle hygrométrique"
+      },
+      {
+        "code": "SCAP060305",
+        "libelle": "Musée ou centre d'art sans protection patrimoniale– Salle d'animation audiovisuelle"
+      }
+    ]
+  },
+  {
+    "libelle": "Culture et spectacles - Salle d'exposition & Galerie d'art",
+    "sous_categories": []
+  },
+  {
+    "libelle": "Culture et spectacles - Salle de spectacles vivants sans protection patrimoniale",
+    "sous_categories": [
+      {
+        "code": "SCAP060500",
+        "libelle": "Salle de spectacles vivants sans protection patrimoniale - Valeur par défaut"
+      },
+      {
+        "code": "SCAP060501",
+        "libelle": "Salle de spectacles vivants sans protection patrimoniale - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP060502",
+        "libelle": "Salle de spectacles vivants sans protection patrimoniale - Zone d’accueil du public"
+      },
+      {
+        "code": "SCAP060503",
+        "libelle": "Salle de spectacles vivants sans protection patrimoniale - Salle de spectacle et de répétition"
+      },
+      {
+        "code": "SCAP060506",
+        "libelle": "Salle de spectacles vivants sans protection patrimoniale – Loge des artistes"
+      },
+      {
+        "code": "SCAP060507",
+        "libelle": "Salle de spectacles vivants sans protection patrimoniale – Atelier et zone technique"
+      },
+      {
+        "code": "SCAP060511",
+        "libelle": "Salle de spectacles vivants sans protection patrimoniale - Zone de stockage sans contrôle hygrométrique"
+      },
+      {
+        "code": "SCAP060513",
+        "libelle": "Salle de spectacles vivants sans protection patrimoniale – Foyer et zone de convivialité"
+      },
+      {
+        "code": "SCAP060515",
+        "libelle": "Salle de spectacles vivants sans protection patrimoniale - Studio de répétition"
+      }
+    ]
+  },
+  {
+    "libelle": "Culture et spectacles - Salle de spectacles vivants avec protection patrimoniale",
+    "sous_categories": [
+      {
+        "code": "SCAP060800",
+        "libelle": "Salle de spectacles vivants avec protection patrimoniale - Valeur par défaut"
+      },
+      {
+        "code": "SCAP060801",
+        "libelle": "Salle de spectacles vivants avec protection patrimoniale - Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP060802",
+        "libelle": "Salle de spectacles vivants avec protection patrimoniale – Loge des artistes"
+      },
+      {
+        "code": "SCAP060803",
+        "libelle": "Salle de spectacles vivants avec protection patrimoniale - Zone d’accueil du public"
+      },
+      {
+        "code": "SCAP060804",
+        "libelle": "Salle de spectacles vivants avec protection patrimoniale – Foyer et zone de convivialité"
+      },
+      {
+        "code": "SCAP060805",
+        "libelle": "Salle de spectacles vivants avec protection patrimoniale - Salle de spectacle et de répétition"
+      },
+      {
+        "code": "SCAP060806",
+        "libelle": "Salle de spectacles vivants avec protection patrimoniale - Studio de répétition"
+      },
+      {
+        "code": "SCAP060807",
+        "libelle": "Salle de spectacles vivants avec protection patrimoniale - Zone de stockage sans contrôle hygrométrique"
+      },
+      {
+        "code": "SCAP060808",
+        "libelle": "Salle de spectacles vivants avec protection patrimoniale – Atelier et zone technique"
+      }
+    ]
+  },
+  {
+    "libelle": "Culture et spectacles - Cinéma",
+    "sous_categories": [
+      {
+        "code": "SCAP060600",
+        "libelle": "Cinéma - Valeur par défaut"
+      },
+      {
+        "code": "SCAP060601",
+        "libelle": "Cinéma – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP060602",
+        "libelle": "Cinéma – Accueil du public et couloirs"
+      },
+      {
+        "code": "SCAP060603",
+        "libelle": "Cinéma– Salle de cinéma et cabine de projection"
+      }
+    ]
+  },
+  {
+    "libelle": "Culture et spectacles - Espèces vivantes",
+    "sous_categories": [
+      {
+        "code": "SCAP060700",
+        "libelle": "Espèces vivantes - Valeur par défaut"
+      },
+      {
+        "code": "SCAP060701",
+        "libelle": "Espèces vivantes – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP060702",
+        "libelle": "Espèces vivantes - Hall d'accueil"
+      },
+      {
+        "code": "SCAP060703",
+        "libelle": "Espèces vivantes - Serres"
+      },
+      {
+        "code": "SCAP060704",
+        "libelle": "Espèces vivantes – Aquarium et vivarium"
+      },
+      {
+        "code": "SCAP060706",
+        "libelle": "Espèces vivantes - Parc zoologique  (Enclos fermés et couverts d'hébergement des animaux)"
+      },
+      {
+        "code": "SCAP060708",
+        "libelle": "Espèces vivantes - Zone de soins vétérinaires"
+      }
+    ]
+  },
+  {
+    "libelle": "Enseignement Primaire",
+    "sous_categories": [
+      {
+        "code": "SCAP070100",
+        "libelle": "Enseignement Primaire - Valeur par défaut"
+      },
+      {
+        "code": "SCAP070101",
+        "libelle": "Enseignement primaire – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP070102",
+        "libelle": "Enseignement Primaire - Salles d'enseignement Maternelle"
+      },
+      {
+        "code": "SCAP070103",
+        "libelle": "Enseignement Primaire - Salles d'enseignement Elémentaire"
+      },
+      {
+        "code": "SCAP070104",
+        "libelle": "Enseignement Primaire - Salles multi actiivté & Périscolaire"
+      },
+      {
+        "code": "SCAP070105",
+        "libelle": "Enseignement Primaire - Internat primaire"
+      }
+    ]
+  },
+  {
+    "libelle": "Enseignement Secondaire",
+    "sous_categories": [
+      {
+        "code": "SCAP070200",
+        "libelle": "Enseignement Secondaire - Valeur par défaut"
+      },
+      {
+        "code": "SCAP070201",
+        "libelle": "Enseignement secondaire – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP070202",
+        "libelle": "Enseignement Secondaire - Collège - Salles d'enseignements généraux"
+      },
+      {
+        "code": "SCAP070203",
+        "libelle": "Enseignement Secondaire - Collège  - Salles d'enseignements professionnels adaptés"
+      },
+      {
+        "code": "SCAP070205",
+        "libelle": "Enseignement Secondaire - Lycée d'enseignement général (LG) ou Salles d'enseignement banalisé - Toutes séries confondues"
+      },
+      {
+        "code": "SCAP070207",
+        "libelle": "Enseignement Secondaire - Salles de TP"
+      },
+      {
+        "code": "SCAP070213",
+        "libelle": "Enseignement Secondaire - Lycée d'enseignement général et techhnologique agricole - Lycée d'enseignement professionnel agricole"
+      },
+      {
+        "code": "SCAP070215",
+        "libelle": "Enseignement Secondaire - Lycée d'enseignement professionnel"
+      },
+      {
+        "code": "SCAP070216",
+        "libelle": "Enseignement Secondaire - Etablissement régional d'enseignement adapté"
+      },
+      {
+        "code": "SCAP070217",
+        "libelle": "Enseignement Secondaire - Internat secondaire"
+      }
+    ]
+  },
+  {
+    "libelle": "Enseignement Supérieur",
+    "sous_categories": [
+      {
+        "code": "SCAP070300",
+        "libelle": "Enseignement Supérieur - Valeur par défaut"
+      },
+      {
+        "code": "SCAP070301",
+        "libelle": "Enseignement supérieur – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP070305",
+        "libelle": "Enseignement Supérieur - Amphithéâtre, Auditorium, Salles de conférences"
+      },
+      {
+        "code": "SCAP070306",
+        "libelle": "Enseignement Supérieur - Salles de formation, d'enseignement ou de vie de campus - Sans Process"
+      },
+      {
+        "code": "SCAP070307",
+        "libelle": "Enseignement supérieur - Salles de formation, d'enseignement ou de TP"
+      },
+      {
+        "code": "SCAP070315",
+        "libelle": "Enseignement supérieur - Ateliers et Halles techniques avec Process"
+      }
+    ]
+  },
+  {
+    "libelle": "Enseignement - Formation continue pour adultes",
+    "sous_categories": [
+      {
+        "code": "SCAP070400",
+        "libelle": "Formation continue pour adultes - Valeur par défaut"
+      },
+      {
+        "code": "SCAP070401",
+        "libelle": "Formation continue pour adultes – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP070402",
+        "libelle": "Formation continue pour adultes - Amphithéâtre, Auditorium, Salles de conférences"
+      },
+      {
+        "code": "SCAP070403",
+        "libelle": "Formation continue pour adultes - Salles de formation et d'enseignement banalisé - Sans Process"
+      },
+      {
+        "code": "SCAP070404",
+        "libelle": "Formation continue pour adultes - Salles de formation et d'enseignement banalisé - Avec Process"
+      },
+      {
+        "code": "SCAP070405",
+        "libelle": "Formation continue pour adultes - Ateliers et Halles techniques avec Process"
+      }
+    ]
+  },
+  {
+    "libelle": "Etablissement de nuit et de loisirs",
+    "sous_categories": [
+      {
+        "code": "SCAP0800",
+        "libelle": "Etablissement de nuit et de loisirs - Valeur par défaut"
+      },
+      {
+        "code": "SCAP0801",
+        "libelle": "Etablissement de nuit et loisirs – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP0802",
+        "libelle": "Etablissement de nuit et de loisirs - Académie de billard"
+      },
+      {
+        "code": "SCAP0803",
+        "libelle": "Etablissement de nuit et de loisirs - Bowling"
+      },
+      {
+        "code": "SCAP0804",
+        "libelle": "Etablissement de nuit et de loisirs - Casino"
+      },
+      {
+        "code": "SCAP0805",
+        "libelle": "Etablissement de nuit et de loisirs - Discothèque"
+      },
+      {
+        "code": "SCAP0806",
+        "libelle": "Etablissement de nuit et de loisirs - Escape Game"
+      },
+      {
+        "code": "SCAP0807",
+        "libelle": "Etablissement de nuit et de loisirs - Espace Aqua ludique"
+      },
+      {
+        "code": "SCAP0808",
+        "libelle": "Etablissement de nuit et de loisirs - Espace récréatif pour enfants"
+      },
+      {
+        "code": "SCAP0809",
+        "libelle": "Etablissement de nuit et de loisirs - Laser Game"
+      }
+    ]
+  },
+  {
+    "libelle": "Hébergement touristique de courte durée (auberge de jeunesse, centre-sportif, colonies de vacances, gîte d'étape et refuge de montagne)",
+    "sous_categories": [
+      {
+        "code": "SCAP0900",
+        "libelle": "Hébergement touristique de courte durée - Valeur par défaut"
+      },
+      {
+        "code": "SCAP0901",
+        "libelle": "Hébergement touristique de courte durée - Administration et bureaux (bureaux standards)"
+      },
+      {
+        "code": "SCAP0902",
+        "libelle": "Hébergement touristique de courte durée - Sanitaires et zone de couchages"
+      },
+      {
+        "code": "SCAP0903",
+        "libelle": "Hébergement touristique de courte durée - Zone de restauration"
+      },
+      {
+        "code": "SCAP0904",
+        "libelle": "Hébergement touristique de courte durée - Cuisine"
+      }
+    ]
+  },
+  {
+    "libelle": "Hôtellerie",
+    "sous_categories": [
+      {
+        "code": "SCAP1000",
+        "libelle": "Hôtel - Valeur par défaut"
+      },
+      {
+        "code": "SCAP1001",
+        "libelle": "Hôtel - Administration et bureaux (bureaux standards)"
+      },
+      {
+        "code": "SCAP1002",
+        "libelle": "Hôtel 1 étoile et non classé – Chambres et services"
+      },
+      {
+        "code": "SCAP1003",
+        "libelle": "Hôtel 2 étoiles – Chambres et services"
+      },
+      {
+        "code": "SCAP1004",
+        "libelle": "Hôtel 3 étoiles – Chambres et services"
+      },
+      {
+        "code": "SCAP1005",
+        "libelle": "Hôtel 4 étoiles– Chambres et services"
+      },
+      {
+        "code": "SCAP1006",
+        "libelle": "Hôtel 5 étoiles et plus – Chambres et services"
+      },
+      {
+        "code": "SCAP1007",
+        "libelle": "Hôtel - Piscine (dont vestiaires, douches et sanitaires associés)"
+      },
+      {
+        "code": "SCAP1009",
+        "libelle": "Hôtel - Salle de sport de pratique individuelle (Machines cardio et musculation)"
+      },
+      {
+        "code": "SCAP1010",
+        "libelle": "Hôtel - Sauna et Hammam"
+      }
+    ]
+  },
+  {
+    "libelle": "Imprimerie et reprographie",
+    "sous_categories": [
+      {
+        "code": "SCAP1100",
+        "libelle": "Imprimerie et reprographie - Valeur par défaut"
+      },
+      {
+        "code": "SCAP1101",
+        "libelle": "Imprimerie et reprographie – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP1102",
+        "libelle": "Imprimerie et reprographie - Atelier d'imprimerie offset"
+      },
+      {
+        "code": "SCAP1103",
+        "libelle": "Imprimerie et reprographie - Atelier d'imprimerie numérique"
+      },
+      {
+        "code": "SCAP1104",
+        "libelle": "Imprimerie et reprographie - Local de stockage de matières premières et produits finis"
+      }
+    ]
+  },
+  {
+    "libelle": "Justice - Tribunaux",
+    "sous_categories": [
+      {
+        "code": "SCAP120100",
+        "libelle": "Tribunaux - Valeur par défaut"
+      },
+      {
+        "code": "SCAP120101",
+        "libelle": "Tribunaux – Administration et bureaux (bureaux standards)"
+      },
+      {
+        "code": "SCAP120102",
+        "libelle": "Tribunaux - Salles des pas perdus"
+      },
+      {
+        "code": "SCAP120103",
+        "libelle": "Tribunaux - Salles d'audience"
+      },
+      {
+        "code": "SCAP120104",
+        "libelle": "Tribunaux - Scellés avec contraintes hygrothermiques spécifiques"
+      }
+    ]
+  },
+  {
+    "libelle": "Justice - Etablissements pénitentiaires",
+    "sous_categories": [
+      {
+        "code": "SCAP120200",
+        "libelle": "Etablissements pénitentiaires (Valeur par défaut)"
+      },
+      {
+        "code": "SCAP120201",
+        "libelle": "Etablissements pénitentiaires - Administration et bureaux (bureaux standards)"
+      },
+      {
+        "code": "SCAP120202",
+        "libelle": "Etablissements pénitentiaires - Zone de détention"
+      },
+      {
+        "code": "SCAP120204",
+        "libelle": "Etablissements pénitentiaires - Locaux hors zone de détention"
+      },
+      {
+        "code": "SCAP120205",
+        "libelle": "Etablissements pénitentiaires – Cuisine centrale de production"
+      },
+      {
+        "code": "SCAP120206",
+        "libelle": "Etablissements pénitentiaires – Blanchisserie"
+      }
+    ]
+  },
+  {
+    "libelle": "Justice - Protection Judiciaire de la Jeunesse",
+    "sous_categories": [
+      {
+        "code": "SCAP120300",
+        "libelle": "Protection Judiciaire de la Jeunesse - Valeur par défaut"
+      },
+      {
+        "code": "SCAP120301",
+        "libelle": "Protection Judiciaire de la Jeunesse - Administration et bureaux (bureaux standards)"
+      },
+      {
+        "code": "SCAP120302",
+        "libelle": "Protection Judiciaire de la Jeunesse - Hébergement des mineurs"
+      },
+      {
+        "code": "SCAP120303",
+        "libelle": "Protection Judiciaire de la Jeunesse - Salles d'enseignement et activités"
+      }
+    ]
+  },
+  {
+    "libelle": "Laboratoires (hors périmètre médical : étalonnage, suivi écologique…)",
+    "sous_categories": [
+      {
+        "code": "SCAP1300",
+        "libelle": "Laboratoire - Valeur par défaut"
+      },
+      {
+        "code": "SCAP1301",
+        "libelle": "Laboratoire – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP1302",
+        "libelle": "Laboratoire – Zone laboratoire"
+      }
+    ]
+  },
+  {
+    "libelle": "Logistique",
+    "sous_categories": [
+      {
+        "code": "SCAP1400",
+        "libelle": "Logistique - Valeur par défaut"
+      },
+      {
+        "code": "SCAP1401",
+        "libelle": "Logistique - Administration et bureaux (bureaux standards)"
+      },
+      {
+        "code": "SCAP1402",
+        "libelle": "Logistique de froid négatif (Référence -18°C)"
+      },
+      {
+        "code": "SCAP1403",
+        "libelle": "Logistique ou messagerie température dirigée froid positif +1 à +8°C – produits frais (référence à +3°C)"
+      },
+      {
+        "code": "SCAP1404",
+        "libelle": "Logistique ou messagerie température dirigée +12 à +17°C – produits frais (référence à +15°C)"
+      },
+      {
+        "code": "SCAP1405",
+        "libelle": "Entrepôt ou messagerie sans besoin de maintien en température du produit (avec ou sans maintien hors-gel des locaux)"
+      },
+      {
+        "code": "SCAP1406",
+        "libelle": "Entrepôt à température ambiante (évolution libre entre +12°C et +26°C) ou avec maintien hors-gel pour les besoins du produit"
+      }
+    ]
+  },
+  {
+    "libelle": "Parc d'attractions et parc à thèmes",
+    "sous_categories": [
+      {
+        "code": "SCAP1500",
+        "libelle": "Parc d'attractions et parc à thème - Valeur par défaut"
+      },
+      {
+        "code": "SCAP1501",
+        "libelle": "Parcs d’attractions et parc à thème – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP1502",
+        "libelle": "Parc d’attractions parc à thème – Attraction bâtiment semi-ouvert"
+      },
+      {
+        "code": "SCAP1505",
+        "libelle": "Parc d’attractions parc à thème – Attraction bâtiment clos"
+      },
+      {
+        "code": "SCAP1507",
+        "libelle": "Parc d’attractions parc à thème – Locaux techniques et ateliers de maintenance"
+      }
+    ]
+  },
+  {
+    "libelle": "Parc d'expositions",
+    "sous_categories": [
+      {
+        "code": "SCAP1600",
+        "libelle": "Parc d'expositions - Valeur par défaut"
+      },
+      {
+        "code": "SCAP1601",
+        "libelle": "Parcs d’exposition – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP1602",
+        "libelle": "Parc d'expositions - Halles d'expositions"
+      }
+    ]
+  },
+  {
+    "libelle": "Palais des congrès",
+    "sous_categories": [
+      {
+        "code": "SCAP3000",
+        "libelle": "Palais des congrès – Valeur par défaut"
+      },
+      {
+        "code": "SCAP3001",
+        "libelle": "Palais des congrès – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP3002",
+        "libelle": "Palais des congrès – Galerie marchande et zone d’expositions"
+      },
+      {
+        "code": "SCAP3003",
+        "libelle": "Palais des congrès – Salles de conférences"
+      },
+      {
+        "code": "SCAP3004",
+        "libelle": "Palais des congrès – Salles de spectacles"
+      }
+    ]
+  },
+  {
+    "libelle": "Résidences de tourisme et villages ou clubs de vacances",
+    "sous_categories": [
+      {
+        "code": "SCAP1700",
+        "libelle": "Résidences de tourisme, village ou club de vacances, ERP - Valeur par défaut"
+      },
+      {
+        "code": "SCAP1701",
+        "libelle": "Résidences de tourisme, village ou club de vacances, ERP - Administration et bureaux (bureaux standard)"
+      },
+      {
+        "code": "SCAP1702",
+        "libelle": "Résidences de tourisme, ERP, 1 étoile et non classé - Appartements et services (hors restauration)"
+      },
+      {
+        "code": "SCAP1703",
+        "libelle": "Résidence de tourisme, ERP, 2 étoiles - Appartements et services (hors restauration)"
+      },
+      {
+        "code": "SCAP1704",
+        "libelle": "Résidence de tourisme, ERP, 3 étoiles - Appartements et services (hors restauration)"
+      },
+      {
+        "code": "SCAP1705",
+        "libelle": "Résidence de tourisme, ERP, 4 étoiles - Appartements et services (hors restauration)"
+      },
+      {
+        "code": "SCAP1706",
+        "libelle": "Résidence de tourisme, ERP, 5 étoiles et plus - Appartements et services (hors restauration)"
+      },
+      {
+        "code": "SCAP1710",
+        "libelle": "Village ou club de vacances, ERP, 1 étoile et non classé - Chambres et services (hors restauration)"
+      },
+      {
+        "code": "SCAP1711",
+        "libelle": "Village ou club de vacances, ERP, 2 étoiles - Chambres et services (hors restauration)"
+      },
+      {
+        "code": "SCAP1712",
+        "libelle": "Village ou club de vacances, ERP, 3 étoiles - Chambres et services (hors restauration)"
+      },
+      {
+        "code": "SCAP1713",
+        "libelle": "Village ou club de vacances, ERP, 4 étoiles - Chambres et services (hors restauration)"
+      },
+      {
+        "code": "SCAP1714",
+        "libelle": "Village ou club de vacances, ERP, 5 étoiles et plus - Chambres et services (hors restauration)"
+      },
+      {
+        "code": "SCAP1715",
+        "libelle": "Résidence de tourisme, village ou club de vacances, ERP – Piscine (dont vestiaires, douches et sanitaires associés)"
+      },
+      {
+        "code": "SCAP1719",
+        "libelle": "Résidences de tourisme, village ou club de vacances, ERP - Salle de sport de pratique individuelle (Machines cardio et musculation)"
+      },
+      {
+        "code": "SCAP1720",
+        "libelle": "Résidences de tourisme, village ou club de vacances, ERP - Sauna et Hammam"
+      }
+    ]
+  },
+  {
+    "libelle": "Restauration - Débit de boissons",
+    "sous_categories": [
+      {
+        "code": "SCAP1800",
+        "libelle": "Restauration - Valeur par défaut"
+      },
+      {
+        "code": "SCAP1801",
+        "libelle": "Restauration et débits de boissons - Administration et bureaux (bureaux standard)"
+      },
+      {
+        "code": "SCAP1802",
+        "libelle": "Restaurant gastronomique"
+      },
+      {
+        "code": "SCAP1803",
+        "libelle": "Restaurant traditionnel ou Brasserie"
+      },
+      {
+        "code": "SCAP1804",
+        "libelle": "Cafétéria"
+      },
+      {
+        "code": "SCAP1815",
+        "libelle": "Restauration en service continu en libre-service (avec plateaux) - Self"
+      },
+      {
+        "code": "SCAP1805",
+        "libelle": "Restauration sans service à la place (vente emportée ou livrée)"
+      },
+      {
+        "code": "SCAP1806",
+        "libelle": "Restauration rapide commerciale continue (Burger - Salade - Kebab, …)"
+      },
+      {
+        "code": "SCAP1807",
+        "libelle": "Restauration rapide debout (Sandwicherie)"
+      },
+      {
+        "code": "SCAP1808",
+        "libelle": "Restauration collective scolaire et universitaire"
+      },
+      {
+        "code": "SCAP1809",
+        "libelle": "Bar et café (sans restauration)"
+      },
+      {
+        "code": "SCAP1810",
+        "libelle": "Restauration collective avec services - Restauration inter-entreprises"
+      },
+      {
+        "code": "SCAP1811",
+        "libelle": "Restauration collective – Cuisine centrale"
+      },
+      {
+        "code": "SCAP1812",
+        "libelle": "Restauration et débit de boisson - Réserve et/ou meubles froid négatif"
+      },
+      {
+        "code": "SCAP1813",
+        "libelle": "Restauration et débit de boisson - Réserve et/ou meubles froid positif"
+      },
+      {
+        "code": "SCAP1814",
+        "libelle": "Restauration et débit de boissons – Réserve – Température ambiante"
+      }
+    ]
+  },
+  {
+    "libelle": "Salles serveurs et centres d'exploitation informatique",
+    "sous_categories": [
+      {
+        "code": "SCAP1900",
+        "libelle": "Salle serveur & Data Center (Valeur par défaut)"
+      },
+      {
+        "code": "SCAP1901",
+        "libelle": "Local serveurs (surface de salle IT inférieure à 20 m²)"
+      },
+      {
+        "code": "SCAP1902",
+        "libelle": "Salle serveurs (surface de salle IT comprise entre 20 et 100 m²)"
+      },
+      {
+        "code": "SCAP1903",
+        "libelle": "Mini Data Center (surface de salle IT comprise entre 100 et 500 m²)"
+      },
+      {
+        "code": "SCAP1904",
+        "libelle": "Petit Data Center (surface de salle IT comprise entre 500 et 1 000 m²)"
+      },
+      {
+        "code": "SCAP1905",
+        "libelle": "Moyen Data Center (surface de salle IT comprise entre 1 000 m² à 5 000 m²)"
+      },
+      {
+        "code": "SCAP1906",
+        "libelle": "Grand Data Center (surface de salle IT comprise entre 5 000 m² à 10 000 m²)"
+      },
+      {
+        "code": "SCAP1907",
+        "libelle": "Très grand Data Center (surface de salle IT supérieure à 10 000 m²)"
+      }
+    ]
+  },
+  {
+    "libelle": "Centres hospitaliers",
+    "sous_categories": [
+      {
+        "code": "SCAP200100",
+        "libelle": "Centres Hospitaliers (Valeur par défaut)"
+      },
+      {
+        "code": "SCAP200101",
+        "libelle": "Centres hospitaliers – Zone accueil public"
+      },
+      {
+        "code": "SCAP200102",
+        "libelle": "Centres hospitaliers – Administration non intégrée dans un service de soins (bureaux standards)"
+      },
+      {
+        "code": "SCAP200103",
+        "libelle": "Centres Hospitaliers - Consultation"
+      },
+      {
+        "code": "SCAP200104",
+        "libelle": "Centres Hospitaliers - Hospitalisation conventionnelle"
+      },
+      {
+        "code": "SCAP200105",
+        "libelle": "Centres Hospitaliers - Hospitalisation ambulatoire"
+      },
+      {
+        "code": "SCAP200106",
+        "libelle": "Centres hospitaliers – Imageries médicales (mammographie, tomographie, échographie, radiographie, IRM…)"
+      },
+      {
+        "code": "SCAP200107",
+        "libelle": "Centres hospitaliers – Laboratoires courants"
+      },
+      {
+        "code": "SCAP200108",
+        "libelle": "Centres hospitaliers – Rééducation fonctionnelle – Kinésithérapie (SSR, thermothérapie, massages…)"
+      },
+      {
+        "code": "SCAP200109",
+        "libelle": "Centres hospitaliers – Blocs opératoires (blocs opératoires programmés et blocs opératoires d’urgence)"
+      },
+      {
+        "code": "SCAP200111",
+        "libelle": "Centres Hospitaliers - Réanimation"
+      },
+      {
+        "code": "SCAP200112",
+        "libelle": "Centres hospitaliers – Salles blanches (pharmacie, chimiothérapie, dialyse, oxygénothérapie, prélèvements d’organes…)"
+      },
+      {
+        "code": "SCAP200113",
+        "libelle": "Centres hospitaliers – Laboratoires classés P2, P3, P4"
+      },
+      {
+        "code": "SCAP200114",
+        "libelle": "Centres Hospitaliers - Stérilisation"
+      },
+      {
+        "code": "SCAP200115",
+        "libelle": "Centres Hospitaliers - Blanchisserie"
+      },
+      {
+        "code": "SCAP200116",
+        "libelle": "Centres Hospitaliers – Restauration collective avec services – Restauration collective inter-entreprises"
+      },
+      {
+        "code": "SCAP200117",
+        "libelle": "Centres hospitaliers – Restauration collective – Cuisine centrale (plateau repas)"
+      },
+      {
+        "code": "SCAP200118",
+        "libelle": "Centres hospitaliers – Chambres froides positives"
+      }
+    ]
+  },
+  {
+    "libelle": "Santé - Etablissements médico-sociaux",
+    "sous_categories": [
+      {
+        "code": "SCAP200200",
+        "libelle": "Etablissements médico-sociaux - Valeur par défaut"
+      },
+      {
+        "code": "SCAP200201",
+        "libelle": "Centre médical (Maison médicale - Protection Maternelle et Infantile)"
+      },
+      {
+        "code": "SCAP200202",
+        "libelle": "Centre médical spécialisé pour enfants et adolescents (CAMSP – CMPP)"
+      },
+      {
+        "code": "SCAP200203",
+        "libelle": "Etablissement médico-social – Administration et bureaux (bureaux standards)"
+      },
+      {
+        "code": "SCAP200204",
+        "libelle": "Etablissement d'hébergement pour personnes âgées dépendantes (EHPAD) - Zones de vie"
+      },
+      {
+        "code": "SCAP200205",
+        "libelle": "Etablissement de prise en charge pour les enfants et adolescents (IEM – EEAP – IME – IDA – IDV - ITEP) - Zones de vie"
+      },
+      {
+        "code": "SCAP200206",
+        "libelle": "Etablissement médicalisé d'hébergement permanent pour adultes dépendants (MAS – FAM/EAM) - Zones de vie"
+      },
+      {
+        "code": "SCAP200207",
+        "libelle": "Etablissement d'hébergement social ou médico-social de mineurs en difficultés (MECS) - Zones de vie"
+      },
+      {
+        "code": "SCAP200208",
+        "libelle": "Etablissement médico-social – Laverie"
+      },
+      {
+        "code": "SCAP200209",
+        "libelle": "Etablissement médico-social – Restauration collective avec services"
+      },
+      {
+        "code": "SCAP200210",
+        "libelle": "Etablissement de Balnéothérapie – Bassins et piscines (dont vestiaires et douches)"
+      },
+      {
+        "code": "SCAP200211",
+        "libelle": "Etablissement de Balnéothérapie – Zone de soins (massages, sauna et hammam)"
+      }
+    ]
+  },
+  {
+    "libelle": "Santé libérale",
+    "sous_categories": [
+      {
+        "code": "SCAP200300",
+        "libelle": "Santé libérale – Valeur par défaut"
+      },
+      {
+        "code": "SCAP200301",
+        "libelle": "Santé libérale – Administration et bureaux (bureaux standards)"
+      },
+      {
+        "code": "SCAP200302",
+        "libelle": "Santé libérale – Imagerie médicale"
+      },
+      {
+        "code": "SCAP200303",
+        "libelle": "Santé libérale – Laboratoire médical (y compris accueil et salle d’attente associés)"
+      },
+      {
+        "code": "SCAP200304",
+        "libelle": "Santé libérale – Kinésithérapie, Rééducation fonctionnelle (y compris accueil et salle d’attente associés)"
+      },
+      {
+        "code": "SCAP200305",
+        "libelle": "Santé libérale – Ophtalmologie (y compris accueil et salle d’attente associés)"
+      },
+      {
+        "code": "SCAP200306",
+        "libelle": "Santé libérale – Prestations dentaires (y compris accueil et salle d’attente associés)"
+      },
+      {
+        "code": "SCAP200307",
+        "libelle": "Santé libérale – Autre activité de santé libérale sans process (y compris accueil et salle d’attente associés)"
+      }
+    ]
+  },
+  {
+    "libelle": "Sports",
+    "sous_categories": [
+      {
+        "code": "SCAP2100",
+        "libelle": "Sports - Valeur par défaut"
+      },
+      {
+        "code": "SCAP2101",
+        "libelle": "Sports - Administration et bureaux (bureaux standards)"
+      },
+      {
+        "code": "SCAP2102",
+        "libelle": "Sports - Vestiaires, douches et sanitaires (sauf vestiaires de piscines et patinoires)"
+      },
+      {
+        "code": "SCAP2103",
+        "libelle": "Récupération sportive (Massage - Cryothérapie en bassin ou cabine), Sauna, Hammam"
+      },
+      {
+        "code": "SCAP2104",
+        "libelle": "Centre équestre"
+      },
+      {
+        "code": "SCAP2105",
+        "libelle": "Gymnase (applicable à : Cesta punta, Salle d'escalade, Squash ou Tennis couvert…)"
+      },
+      {
+        "code": "SCAP2106",
+        "libelle": "Stade/vélodrome, Hippodrome et Cynodrome - non couvert"
+      },
+      {
+        "code": "SCAP2107",
+        "libelle": "Patinoire, dont vestiaires, douches et sanitaires"
+      },
+      {
+        "code": "SCAP2108",
+        "libelle": "Piscine, dont vestiaires, douches et sanitaires"
+      },
+      {
+        "code": "SCAP2109",
+        "libelle": "Salle d'athlétisme couverte"
+      },
+      {
+        "code": "SCAP2110",
+        "libelle": "Salle de danse"
+      },
+      {
+        "code": "SCAP2111",
+        "libelle": "Salle de sport collectif (Basket ball, Hand ball, Volley ball, Futsal…)"
+      },
+      {
+        "code": "SCAP2112",
+        "libelle": "Salle de sport de combat (Dojo)"
+      },
+      {
+        "code": "SCAP2113",
+        "libelle": "Salle de sport de cours collectifs (fitness, pilates…)"
+      },
+      {
+        "code": "SCAP2114",
+        "libelle": "Salle de sport de pratique individuelle (Machines cardio et musculation)"
+      },
+      {
+        "code": "SCAP2118",
+        "libelle": "Stand de tir"
+      },
+      {
+        "code": "SCAP2117",
+        "libelle": "Stade/vélodrome – couvert"
+      }
+    ]
+  },
+  {
+    "libelle": "Stationnement",
+    "sous_categories": [
+      {
+        "code": "SCAP2200",
+        "libelle": "Stationnement - Valeur par défaut"
+      },
+      {
+        "code": "SCAP2201",
+        "libelle": "Stationnement en infrastructure (Sous-sol en ventilation mécanique)"
+      },
+      {
+        "code": "SCAP2202",
+        "libelle": "Stationnement en superstructure (Silo en ventilation naturelle, Parc de stationnement largement ventilé)"
+      },
+      {
+        "code": "SCAP2203",
+        "libelle": "Stationnement – Station-service (en infra ou superstructure)"
+      },
+      {
+        "code": "SCAP2204",
+        "libelle": "Stationnement – Aire de lavage (en infra ou superstructure)"
+      }
+    ]
+  },
+  {
+    "libelle": "Terrain de camping et parcs pour caravanes ou véhicules de loisirs",
+    "sous_categories": [
+      {
+        "code": "SCAP2300",
+        "libelle": "Terrain de camping -  Valeur par défaut"
+      },
+      {
+        "code": "SCAP2301",
+        "libelle": "Terrain de camping – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP2302",
+        "libelle": "Terrain de camping -  Blocs sanitaires"
+      }
+    ]
+  },
+  {
+    "libelle": "Transport aérien de voyageurs - Site aéroporturaire",
+    "sous_categories": [
+      {
+        "code": "SCAP2400",
+        "libelle": "Transport aérien de voyageurs – Valeur par défaut"
+      },
+      {
+        "code": "SCAP2401",
+        "libelle": "Transport aérien de voyageurs – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP2402",
+        "libelle": "Transport aérien de voyageurs – Zones passagers et parties communes de la zone commerciale"
+      },
+      {
+        "code": "SCAP2406",
+        "libelle": "Transport aérien de voyageurs – Zone sûreté et tri bagages"
+      },
+      {
+        "code": "SCAP2410",
+        "libelle": "Transport aérien de voyageurs – Hangars de maintenance aéronautique"
+      }
+    ]
+  },
+  {
+    "libelle": "Transport ferroviaire et guidé de voyageurs",
+    "sous_categories": [
+      {
+        "code": "SCAP2500",
+        "libelle": "Transport ferroviaire et guidé de voyageurs – Valeur par défaut"
+      },
+      {
+        "code": "SCAP2502",
+        "libelle": "Transport ferroviaire et guidé de voyageurs – Zones Voyageurs aériennes"
+      },
+      {
+        "code": "SCAP2503",
+        "libelle": "Transport ferroviaire et guidé de voyageurs – Zones de remisage couvertes"
+      },
+      {
+        "code": "SCAP2504",
+        "libelle": "Transport ferroviaire et guidé de voyageurs – Ateliers de maintenance du matériel roulant – N 1 à 3"
+      },
+      {
+        "code": "SCAP2505",
+        "libelle": "Transport ferroviaire et guidé de voyageurs – Ateliers de maintenance du matériel roulant – N 1 à 4"
+      },
+      {
+        "code": "SCAP2507",
+        "libelle": "Transport ferroviaire et guidé de voyageurs – Locaux de brigade, vestiaires, douches et sanitaires"
+      },
+      {
+        "code": "SCAP2508",
+        "libelle": "Transport ferroviaire et guidé de voyageurs – Zones Voyageurs souterraines"
+      }
+    ]
+  },
+  {
+    "libelle": "Transport maritime ou fluvial de voyageurs",
+    "sous_categories": [
+      {
+        "code": "SCAP2600",
+        "libelle": "Gare maritime ou fluviale - Valeur par défaut"
+      },
+      {
+        "code": "SCAP2601",
+        "libelle": "Gare maritime ou fluviale – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP2602",
+        "libelle": "Gare maritime ou fluviale – Zone d’embarquement ou débarquement des passagers"
+      },
+      {
+        "code": "SCAP2603",
+        "libelle": "Gare maritime ou fluviale – Ateliers de maintenance"
+      }
+    ]
+  },
+  {
+    "libelle": "Transport routier de voyageurs",
+    "sous_categories": [
+      {
+        "code": "SCAP2700",
+        "libelle": "Gare routière -  Valeur par défaut"
+      },
+      {
+        "code": "SCAP2701",
+        "libelle": "Transport routier de voyageurs – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP2702",
+        "libelle": "Transport routier de voyageurs – Zones Voyageurs - hors quai non couverts"
+      },
+      {
+        "code": "SCAP2703",
+        "libelle": "Transport routier de voyageurs – Zones de remisage couvertes et closes"
+      },
+      {
+        "code": "SCAP2704",
+        "libelle": "Transport routier de voyageurs – Ateliers de maintenance"
+      }
+    ]
+  },
+  {
+    "libelle": "Vente et services véhicules légers",
+    "sous_categories": [
+      {
+        "code": "SCAP280100",
+        "libelle": "Vente et  services véhicules légers - Valeur par défaut"
+      },
+      {
+        "code": "SCAP280101",
+        "libelle": "Vente et services véhicules légers – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP280102",
+        "libelle": "Vente et  services véhicules légers - Vente et exposition des véhicules"
+      },
+      {
+        "code": "SCAP280104",
+        "libelle": "Vente et services véhicules légers - Zones atelier"
+      },
+      {
+        "code": "SCAP280106",
+        "libelle": "Vente et  services véhicules légers - Magasin de stockage de pièces"
+      }
+    ]
+  },
+  {
+    "libelle": "Vente et services véhicules utilitaires et véhicules industriels",
+    "sous_categories": [
+      {
+        "code": "SCAP280200",
+        "libelle": "Vente et  services véhicules utilitaires & véhicules industriels - Valeur par défaut"
+      },
+      {
+        "code": "SCAP280201",
+        "libelle": "Vente et services véhicules utilitaires et véhicules industriels – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP280202",
+        "libelle": "Vente et services véhicules utilitaires et véhicules industriels – Vente et exposition des véhicules"
+      },
+      {
+        "code": "SCAP280204",
+        "libelle": "Vente et services véhicules utilitaires et véhicules industriels – Zones atelier"
+      },
+      {
+        "code": "SCAP280206",
+        "libelle": "Vente et  services véhicules utilitaires & véhicules industriels - Magasin de stockage de pièces"
+      }
+    ]
+  },
+  {
+    "libelle": "Vente et services motocycle",
+    "sous_categories": [
+      {
+        "code": "SCAP280300",
+        "libelle": "Vente et  services motocycles - Valeur par défaut"
+      },
+      {
+        "code": "SCAP280301",
+        "libelle": "Vente et services motocycles – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP280302",
+        "libelle": "Vente et services motocycles – Vente et exposition de motocycles"
+      },
+      {
+        "code": "SCAP280304",
+        "libelle": "Vente et services motocycles – Zones atelier"
+      },
+      {
+        "code": "SCAP280305",
+        "libelle": "Vente et  services motocycles - Magasin de stockage de pièces"
+      }
+    ]
+  },
+  {
+    "libelle": "Vente et services engins nautiques et de plaisance",
+    "sous_categories": [
+      {
+        "code": "SCAP280400",
+        "libelle": "Vente et  services engins nautiques et de plaisance - Valeur par défaut"
+      },
+      {
+        "code": "SCAP280401",
+        "libelle": "Vente et services engins nautiques et de plaisance – Administration et bureaux (Bureaux Standards)"
+      },
+      {
+        "code": "SCAP280402",
+        "libelle": "Vente et  services engins nautiques et de plaisance - Vente et exposition des unités"
+      },
+      {
+        "code": "SCAP280404",
+        "libelle": "Vente et services engins nautiques et de plaisance – Zones atelier"
+      },
+      {
+        "code": "SCAP280406",
+        "libelle": "Vente et  services engins nautiques et de plaisance - Magasin de stockage de pièces"
+      }
+    ]
+  },
+  {
+    "libelle": "Service funéraire",
+    "sous_categories": [
+      {
+        "code": "SCAP3104",
+        "libelle": "Service funéraire – Valeur par défaut"
+      },
+      {
+        "code": "SCAP3100",
+        "libelle": "Service funéraire – Administration et bureaux (bureaux standards)"
+      },
+      {
+        "code": "SCAP3101",
+        "libelle": "Service funéraire – Zone d’accueil et de cérémonies"
+      },
+      {
+        "code": "SCAP3102",
+        "libelle": "Service funéraire – Chambre et/ou meubles froid négatif"
+      },
+      {
+        "code": "SCAP3103",
+        "libelle": "Service funéraire – Zone de préparation et crémation (avec four)"
+      }
+    ]
+  }
+]
